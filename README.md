@@ -24,6 +24,7 @@ AdaptIQ is an academic project that proposes an AI-powered adaptive quiz and per
 - [Core modules](#core-modules)
 - [Adaptive assessment approach](#adaptive-assessment-approach)
 - [Technology and engineering approach](#technology-and-engineering-approach)
+- [Detailed architecture notes](#detailed-architecture-notes)
 - [Project documents](#project-documents)
 - [Repository structure](#repository-structure)
 - [Team](#team)
@@ -88,6 +89,8 @@ flowchart TB
 
 The diagram represents the **design proposal** from the project structure document. Specific implementation choices, service boundaries, data stores, and deployment details may evolve during development.
 
+For a service-by-service explanation and implementation decisions to track, see [Detailed Architecture Notes](docs/ARCHITECTURE.md).
+
 ## Core modules
 
 | Module | Intended responsibility |
@@ -134,6 +137,10 @@ The project documents identify the following technologies and practices as part 
 
 These are the technologies described in the project documents. This README does not claim that the complete stack is already integrated or running in production.
 
+## Detailed architecture notes
+
+- [Architecture Notes](docs/ARCHITECTURE.md) — proposed service responsibilities, assessment flow, adaptivity signals, and deployment considerations.
+
 ## Project documents
 
 The repository includes the academic project material below:
@@ -153,6 +160,8 @@ Adapt-IQ/
 ├── ASE Abstract.docx
 ├── AdaptIQ_Project_Review.pptx
 ├── AdaptIQ_Structure_Design (2).docx
+├── docs/
+│   └── ARCHITECTURE.md
 └── README.md
 ```
 
